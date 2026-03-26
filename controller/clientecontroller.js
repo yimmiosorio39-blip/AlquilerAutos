@@ -3,7 +3,7 @@ const bcrypt = require('bcrypt');
 const jwt = require('jsonwebtoken');
 
 // hay que ejecutar el comando npm install jsonwebtoken y crear la variable de entorno JWT_SECRET
-
+// comentado
 const clienteController = {
     // Método para registrar un nuevo cliente
     async registrarCliente(req, res) {
